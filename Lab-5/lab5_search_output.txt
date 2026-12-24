@@ -1,0 +1,57 @@
+Manual tree: scores [3, 5, 2, 9, 0, 7], padded with 0 to 8 leaves.
+Padding is a stated example assumption for the manual's incomplete leaf list.
+Original left-to-right branch order:
+  depth 0 MAX values: [5]
+  depth 1 MIN values: [5, 0]
+  depth 2 MAX values: [5, 9, 7, 0]
+  depth 3 TERMINAL values: [3, 5, 2, 9, 0, 7, 0, 0]
+  root child values: [5, 0]
+  chosen root action: left
+  Minimax value/leaves: 5/8
+  Alpha-beta value/leaves: 5/8
+  alpha-beta pruned leaves: 0
+  alpha-beta trace:
+    evaluate leaf 0 = 3 (alpha=-inf, beta=inf)
+    evaluate leaf 1 = 5 (alpha=3, beta=inf)
+    MAX node 0 returns 5
+    evaluate leaf 2 = 2 (alpha=-inf, beta=5)
+    evaluate leaf 3 = 9 (alpha=2, beta=5)
+    MAX node 1 returns 9
+    MIN node 0 returns 5
+    evaluate leaf 4 = 0 (alpha=5, beta=inf)
+    evaluate leaf 5 = 7 (alpha=5, beta=inf)
+    MAX node 2 returns 7
+    evaluate leaf 6 = 0 (alpha=5, beta=7)
+    evaluate leaf 7 = 0 (alpha=5, beta=7)
+    MAX node 3 returns 0
+    MIN node 1 returns 0
+    MAX node 0 returns 5
+
+Reordered branches (swap utilities 2 and 9 within one MAX node):
+  depth 0 MAX values: [5]
+  depth 1 MIN values: [5, 0]
+  depth 2 MAX values: [5, 9, 7, 0]
+  depth 3 TERMINAL values: [3, 5, 9, 2, 0, 7, 0, 0]
+  root child values: [5, 0]
+  chosen root action: left
+  Minimax value/leaves: 5/8
+  Alpha-beta value/leaves: 5/7
+  alpha-beta pruned leaves: 1
+  alpha-beta trace:
+    evaluate leaf 0 = 3 (alpha=-inf, beta=inf)
+    evaluate leaf 1 = 5 (alpha=3, beta=inf)
+    MAX node 0 returns 5
+    evaluate leaf 2 = 9 (alpha=-inf, beta=5)
+    PRUNE remaining child of MAX node 1: 1 leaf/leaves (alpha=9 >= beta=5)
+    MAX node 1 returns 9
+    MIN node 0 returns 5
+    evaluate leaf 4 = 0 (alpha=5, beta=inf)
+    evaluate leaf 5 = 7 (alpha=5, beta=inf)
+    MAX node 2 returns 7
+    evaluate leaf 6 = 0 (alpha=5, beta=7)
+    evaluate leaf 7 = 0 (alpha=5, beta=7)
+    MAX node 3 returns 0
+    MIN node 1 returns 0
+    MAX node 0 returns 5
+
+Summary: root value remains 5 in both orders; alpha-beta leaves change from 8 to 7 (Minimax evaluates 8 in either order).

@@ -42,6 +42,12 @@ F25-AI-LAB/
 │   ├── create_report.py
 │   └── Lab4_Report.docx
 │
+├── Lab-5/
+│   ├── lab5_minimax.py
+│   ├── test_lab5.py
+│   ├── create_report.py
+│   └── Lab5_Report.docx
+│
 └── README.md
 ```
 
@@ -243,3 +249,38 @@ python create_report.py
 ```
 
 The report includes the manual frontier calculations, heuristic audit, measured A*/UCS expansions, independent path-cost sums, edge-case tests, and the `h(C)=10` overestimate experiment.
+
+# AI Lab 5 – Adversarial Search: Minimax & Alpha-Beta Pruning
+
+## Overview
+
+This lab evaluates the supplied game tree with Minimax and alpha-beta, counts evaluated leaves, and compares original and reordered branches.
+
+## Project Structure
+
+```text
+Lab-5/
+├── lab5_minimax.py
+├── test_lab5.py
+├── create_report.py
+├── Lab5_Report.docx
+└── lab5_search_output.txt
+```
+
+## How to Run
+
+From the repository root:
+
+```bash
+python Lab-5/lab5_minimax.py
+python -m unittest discover -s Lab-5 -p "test_*.py" -v
+```
+
+To regenerate the Word report, install `python-docx` and run:
+
+```bash
+cd Lab-5
+python create_report.py
+```
+
+The manual's six terminal scores are padded with two zeros, as in its reference solution. The report documents that assumption, the Minimax trace, leaf counts, edge cases, and how reordering enables pruning without changing the root decision.
