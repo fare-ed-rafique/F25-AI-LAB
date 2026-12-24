@@ -1,0 +1,14 @@
+Weighted edges (all costs are nonnegative):
+  A -> B: 1
+  A -> C: 6
+  B -> D: 2
+  B -> E: 1
+  C -> F: 3
+  C -> G: 6
+  E -> G: 1
+
+BFS: path A -> C -> G | hops 2 | total cost 12
+UCS: path A -> B -> E -> G | hops 3 | total cost 3
+UCS processing order: A -> B -> E -> D -> G
+Independent UCS path-cost sum: 3
+Interpretation: BFS minimizes hops; UCS minimizes accumulated travel cost.

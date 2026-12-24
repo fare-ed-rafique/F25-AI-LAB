@@ -1,0 +1,13 @@
+DLS on the original graph (root A has depth 0)
+  limit 1: CUTOFF | path NOT FOUND | processed A -> B -> C
+  limit 2: CUTOFF | path NOT FOUND | processed A -> B -> D -> E -> C -> F
+  limit 3: FOUND | path A -> B -> E -> G | processed A -> B -> D -> E -> G
+  limit 4: FOUND | path A -> B -> E -> G | processed A -> B -> D -> E -> G
+
+IDDFS (fresh path-local cycle check for every depth)
+  max depth 1: CUTOFF | path NOT FOUND | attempts 0:CUTOFF [A]; 1:CUTOFF [A -> B -> C]
+  max depth 2: CUTOFF | path NOT FOUND | attempts 0:CUTOFF [A]; 1:CUTOFF [A -> B -> C]; 2:CUTOFF [A -> B -> D -> E -> C -> F]
+  max depth 3: FOUND | path A -> B -> E -> G | attempts 0:CUTOFF [A]; 1:CUTOFF [A -> B -> C]; 2:CUTOFF [A -> B -> D -> E -> C -> F]; 3:FOUND [A -> B -> D -> E -> G]
+  max depth 4: FOUND | path A -> B -> E -> G | attempts 0:CUTOFF [A]; 1:CUTOFF [A -> B -> C]; 2:CUTOFF [A -> B -> D -> E -> C -> F]; 3:FOUND [A -> B -> D -> E -> G]
+
+Cycle edge case A-B-A, goal G: FAILURE | processed A -> B

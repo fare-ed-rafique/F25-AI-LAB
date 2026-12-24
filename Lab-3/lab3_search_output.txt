@@ -1,0 +1,26 @@
+BFS trace (frontier shown next to be processed first):
+  process A | frontier ['B', 'C']
+  process B | frontier ['C', 'D', 'E']
+  process C | frontier ['D', 'E', 'F']
+  process D | frontier ['E', 'F']
+  process E | frontier ['F', 'G']
+  process F | frontier ['G']
+  process G | frontier []
+  path: A -> B -> E -> G
+  processed: A -> B -> C -> D -> E -> F -> G
+
+DFS trace (frontier shown next to be processed first):
+  process A | frontier ['B', 'C']
+  process B | frontier ['D', 'E', 'C']
+  process D | frontier ['E', 'C']
+  process E | frontier ['G', 'C']
+  process G | frontier ['C']
+  path: A -> B -> E -> G
+  processed: A -> B -> D -> E -> G
+
+Summary
+  BFS path: A -> B -> E -> G
+  DFS path: A -> B -> E -> G
+  BFS processed: A -> B -> C -> D -> E -> F -> G
+  DFS processed: A -> B -> D -> E -> G
+  DFS pushes successors in reverse order so the first listed is popped first.

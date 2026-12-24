@@ -21,6 +21,21 @@ F25-AI-LAB/
 │   ├── create_report.py
 │   └── Lab1_Report.docx
 │
+├── Lab-2/
+│   ├── lab2_percepts.py
+│   ├── lab2_model.py
+│   ├── lab2_check.py
+│   ├── create_report.py
+│   └── Lab2_Report.docx
+│
+├── Lab-3/
+│   ├── lab3_search.py
+│   ├── lab3_depth_search.py
+│   ├── lab3_ucs.py
+│   ├── test_lab3.py
+│   ├── create_report.py
+│   └── Lab3_Report.docx
+│
 └── README.md
 ```
 
@@ -77,3 +92,113 @@ The purpose of this repository is to practice Artificial Intelligence concepts, 
 ## Author
 
 Fareed Rafique
+
+# AI Lab 2 – Intelligent Agents & PEAS Framework
+
+**Course:** CAI601400 – Artificial Intelligence<br>
+**Student:** Fareed Rafique
+
+## Overview
+This lab focuses on Intelligent Agents, the PEAS Framework, Environment Classification, and Stateful Agents.
+
+## Lab Tasks
+
+### Task 1: PEAS Framework
+Created PEAS specifications for:
+- Delivery Robot
+- LLM-Based Student Support Agent
+
+### Task 2: Environment Classification
+Classified the environments based on:
+- Observability
+- Determinism
+- Real environment vs. simplified simulator
+
+### Task 3: Stateful Classroom Agent
+Developed a classroom agent that:
+- Monitors classroom temperature.
+- Checks room occupancy.
+- Selects an appropriate operating mode.
+- Remembers its previous mode.
+- Avoids sending repeated commands when the mode has not changed.
+
+## Project Structure
+
+```text
+F25-AI-LAB/
+│
+├── Lab-2/
+│   ├── lab2_percepts.py
+│   ├── lab2_model.py
+│   ├── lab2_check.py
+│   ├── create_report.py
+│   └── Lab2_Report.docx
+│
+└── README.md
+```
+
+## Requirements
+- Python 3
+- Visual Studio Code (optional)
+
+## How to Run
+
+Open the terminal in the repository folder and run:
+
+```bash
+cd Lab-2
+python lab2_percepts.py
+python lab2_model.py
+python lab2_check.py
+```
+
+To generate the report:
+
+```bash
+python create_report.py
+```
+
+## Testing
+The classroom agent was tested with different temperatures and occupancy conditions, including repeated percepts and changes in operating mode.
+
+## Conclusion
+This lab helped in understanding intelligent agents, PEAS specifications, environment properties, and the difference between simple reflex and stateful agents.
+
+# AI Lab 3 – Uninformed Search
+
+## Overview
+
+This lab implements BFS, DFS, DLS, IDDFS, and UCS on a directed emergency-exit graph. It includes reproducible traces, edge-case tests, captured console output, and a Word report.
+
+## Project Structure
+
+```text
+Lab-3/
+├── lab3_search.py
+├── lab3_depth_search.py
+├── lab3_ucs.py
+├── test_lab3.py
+├── create_report.py
+├── Lab3_Report.docx
+└── lab3_*_output.txt
+```
+
+## How to Run
+
+From the repository root:
+
+```bash
+python Lab-3/lab3_search.py
+python Lab-3/lab3_depth_search.py
+python Lab-3/lab3_ucs.py
+python -m unittest discover -s Lab-3 -p "test_*.py" -v
+```
+
+To regenerate the Word report, install `python-docx` and run:
+
+```bash
+cd Lab-3
+python create_report.py
+```
+
+The weighted extension adds `C -> G` and documents all weights in the Lab-3 README/report. These weights produce BFS route cost 12 and UCS route cost 3, as specified in the manual.
