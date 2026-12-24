@@ -1,0 +1,12 @@
+﻿exact query='How do I reset my password?'
+Use the recovery link on the login page. [source: it_help.txt]
+suggestion query='password recovery'
+Possible matches; choose or rephrase your question:
+How do I reset my password? (similarity 0.437)
+Where do I submit my assignment? (similarity 0.000)
+Can illness justify a late submission? (similarity 0.000)
+empty query=''
+Please enter a question.
+unsupported query='volcano geology'
+No matching FAQ. Please contact the help desk.
+FAQ behavior checks passed.

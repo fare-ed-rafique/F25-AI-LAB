@@ -1,0 +1,2 @@
+﻿short tokens: 6 limit: 256 fits: True
+long tokens: 302 limit: 256 fits: False

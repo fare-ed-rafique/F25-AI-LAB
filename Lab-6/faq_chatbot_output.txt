@@ -1,0 +1,8 @@
+﻿FAQ assistant. Type exit to stop.
+You: Bot: Use the recovery link on the login page. [source: it_help.txt]
+You: Bot: Possible matches; choose or rephrase your question:
+How do I reset my password? (similarity 0.429)
+Can illness justify a late submission? (similarity 0.143)
+Where do I submit my assignment? (similarity 0.093)
+You: Bot: No matching FAQ. Please contact the help desk.
+You:

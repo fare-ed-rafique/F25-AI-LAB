@@ -1,0 +1,6 @@
+﻿0: chunks=34 sizes(min/mean/max)=7/36.2/40 original_words=1232 emitted_words=1232 repeated_words=0
+  full labeled evidence in a chunk: {'late': False, 'password': False, 'assignment': False, 'contractor_current': False, 'printer': False}
+10: chunks=42 sizes(min/mean/max)=18/37.9/40 original_words=1232 emitted_words=1592 repeated_words=360
+  full labeled evidence in a chunk: {'late': True, 'password': True, 'assignment': True, 'contractor_current': True, 'printer': True}
+sentence: chunks=42 sizes(min/mean/max)=17/29.3/39 original_words=1232 emitted_words=1232 repeated_words=0
+  full labeled evidence in a chunk: {'late': True, 'password': True, 'assignment': True, 'contractor_current': True, 'printer': True}

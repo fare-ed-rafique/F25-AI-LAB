@@ -48,6 +48,16 @@ F25-AI-LAB/
 │   ├── create_report.py
 │   └── Lab5_Report.docx
 │
+├── Lab-6/
+│   ├── lab6_search.py
+│   ├── task1_tokens.py
+│   ├── task2_chunks.py
+│   ├── task3_retrieval.py
+│   ├── corpus.json
+│   ├── queries.json
+│   ├── requirements.txt
+│   └── Lab6_Report.docx
+│
 └── README.md
 ```
 
@@ -284,3 +294,19 @@ python create_report.py
 ```
 
 The manual's six terminal scores are padded with two zeros, as in its reference solution. The report documents that assumption, the Minimax trace, leaf counts, edge cases, and how reordering enables pruning without changing the root decision.
+
+# AI Lab 6 – NLP Fundamentals: Tokenization, Embeddings & Text Chunking
+
+## Overview
+
+Lab 6 builds a traceable text-retrieval pipeline using tokenization comparisons, real pretrained sentence embeddings, TF-IDF, source-aware chunking, and a held-out retrieval evaluation. The included documents are synthetic teaching data.
+
+## Setup and commands
+
+From `Lab-6`, create a virtual environment and install `requirements.txt`, then follow [Lab-6/README.md](./Lab-6/README.md) for all Task 1, 2, and 3 commands. The first embedding run downloads the public CPU encoder model. Do not upload `.venv` or model caches.
+
+The complete evaluation writes `retrieval_log.csv` and `retrieval_summary.json`; `Lab6_Report.docx` is generated from those actual results. Run the tests with:
+
+```bash
+python -m unittest discover -s Lab-6 -p "test*.py" -v
+```

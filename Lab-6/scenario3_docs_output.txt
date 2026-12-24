@@ -1,0 +1,2 @@
+﻿auth:v2 score=0.431
+Renew an expired API token with POST /v2/token/refresh. Send the refresh_token field; never print its value in logs.

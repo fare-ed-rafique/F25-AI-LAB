@@ -1,0 +1,24 @@
+﻿Original: 'AI, search!'
+  whitespace (2) : ['AI,', 'search!']
+  word-like  (2) : ['AI', 'search']
+Original: "I can't log in."
+  whitespace (4) : ['I', "can't", 'log', 'in.']
+  word-like  (5) : ['I', 'can', 't', 'log', 'in']
+Original: 'help@example.com'
+  whitespace (1) : ['help@example.com']
+  word-like  (3) : ['help', 'example', 'com']
+Original: 'CS4944 version 2.1'
+  whitespace (3) : ['CS4944', 'version', '2.1']
+  word-like  (4) : ['CS4944', 'version', '2', '1']
+Original: ''
+  whitespace (0) : []
+  word-like  (0) : []
+Original: 'یہ ایک مثال ہے'
+  whitespace (4) : ['یہ', 'ایک', 'مثال', 'ہے']
+  word-like  (4) : ['یہ', 'ایک', 'مثال', 'ہے']
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights:  41%|####      | 42/103 [00:00<00:00, 386.06it/s]
+Loading weights: 100%|##########| 103/103 [00:00<00:00, 560.81it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Model subwords for 'AI, search!': ['ai', ',', 'search', '!']
+Model subwords for "I can't log in.": ['i', 'can', "'", 't', 'log', 'in', '.']

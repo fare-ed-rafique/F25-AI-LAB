@@ -1,0 +1,62 @@
+[
+  {
+    "query": "What evidence is needed for an illness extension?",
+    "doc": "late",
+    "evidence": "Late submission is normally penalized. Illness extensions require medical evidence before the deadline.",
+    "split": "dev"
+  },
+  {
+    "query": "How can I reset a forgotten password?",
+    "doc": "password",
+    "evidence": "Forgotten passwords can be reset using the recovery link on the login page. Never share recovery codes with another person.",
+    "split": "dev"
+  },
+  {
+    "query": "Where should I upload coursework and what format is required?",
+    "doc": "assignment",
+    "evidence": "Upload assignments through the learning portal. Submit the final file as a PDF.",
+    "split": "dev"
+  },
+  {
+    "query": "What is the current remote-work condition for contractors?",
+    "doc": "contractor_current",
+    "evidence": "Contractors may work remotely only when the signed contract explicitly permits remote work. Employee approval rules do not replace this condition.",
+    "split": "dev"
+  },
+  {
+    "query": "My printer has power but pages come out blank. What should I check?",
+    "doc": "printer",
+    "evidence": "For blank printer pages, check ink levels and run the printer cleaning utility. Print a test page after cleaning.",
+    "split": "test"
+  },
+  {
+    "query": "How do I regain access to my account?",
+    "doc": "password",
+    "evidence": "Forgotten passwords can be reset using the recovery link on the login page. Never share recovery codes with another person.",
+    "split": "test"
+  },
+  {
+    "query": "How do I hand in my final coursework file?",
+    "doc": "assignment",
+    "evidence": "Upload assignments through the learning portal. Submit the final file as a PDF.",
+    "split": "test"
+  },
+  {
+    "query": "I was sick; can a late submission be excused, and what proof is needed?",
+    "doc": "late",
+    "evidence": "Late submission is normally penalized. Illness extensions require medical evidence before the deadline.",
+    "split": "test"
+  },
+  {
+    "query": "What are tomorrow's international flight prices?",
+    "doc": null,
+    "evidence": null,
+    "split": "test"
+  },
+  {
+    "query": "Who won the city football final last night?",
+    "doc": null,
+    "evidence": null,
+    "split": "test"
+  }
+]

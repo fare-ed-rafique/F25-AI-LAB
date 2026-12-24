@@ -1,0 +1,32 @@
+﻿Backend: tfidf
+Query: How can I regain access to my account?
+late:6 score=0.161
+This document contains ordinary explanatory context so retrieval can be tested across realistic passage lengths and boundaries.
+password:6 score=0.161
+This document contains ordinary explanatory context so retrieval can be tested across realistic passage lengths and boundaries.
+Query: My package arrived broken; what steps should I take?
+late:4 score=0.154
+The examples are deliberately synthetic and should not be used for real decisions. Keep source identifiers and character offsets attached to every extracted passage.
+password:4 score=0.154
+The examples are deliberately synthetic and should not be used for real decisions. Keep source identifiers and character offsets attached to every extracted passage.
+Query: What condition applies to remote work by contractors?
+contractor_current:1 score=0.438
+Contractors may work remotely only when the signed contract explicitly permits remote work. Employee approval rules do not replace this condition. This current synthetic agreement guide applies to contractor arrangements reviewed during the 2025 policy period.
+contractor_archived:1 score=0.260
+The archived 2023 guide allowed contractors to request remote work with supervisor approval. This older passage may conflict with current contracts. This record is retained only to test version conflicts and must not be treated as the current rule.
+Backend: embedding
+Query: How can I regain access to my account?
+password:1 score=0.460
+Forgotten passwords can be reset using the recovery link on the login page. Never share recovery codes with another person. The help desk recommends checking the official sign-in page before opening a support request.
+late:1 score=0.022
+Late submission is normally penalized. Illness extensions require medical evidence before the deadline. The assessment handbook distinguishes ordinary late work from a documented illness request.
+Query: My package arrived broken; what steps should I take?
+printer:1 score=0.108
+For blank printer pages, check ink levels and run the printer cleaning utility. Print a test page after cleaning. The device guide applies to the listed printer workflow and does not describe scanner image problems.
+password:1 score=0.100
+Forgotten passwords can be reset using the recovery link on the login page. Never share recovery codes with another person. The help desk recommends checking the official sign-in page before opening a support request.
+Query: What condition applies to remote work by contractors?
+contractor_current:1 score=0.717
+Contractors may work remotely only when the signed contract explicitly permits remote work. Employee approval rules do not replace this condition. This current synthetic agreement guide applies to contractor arrangements reviewed during the 2025 policy period.
+contractor_archived:1 score=0.584
+The archived 2023 guide allowed contractors to request remote work with supervisor approval. This older passage may conflict with current contracts. This record is retained only to test version conflicts and must not be treated as the current rule.
