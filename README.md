@@ -65,6 +65,13 @@ F25-AI-LAB/
 │   ├── Lab7_Report.docx
 │   └── lab7_output.txt
 │
+├── Lab-8/
+│   ├── campus_guide.py
+│   ├── test_campus_guide.py
+│   ├── create_report.py
+│   ├── Lab8_Report.docx
+│   └── lab8_output.txt
+│
 └── README.md
 ```
 
@@ -325,4 +332,13 @@ Lab 7 combines text tokenization, transparent keyword rules, PEAS, and BFS pathf
 ```powershell
 python Lab-7/lab7_helpdesk.py "Where can I get help with registration?"
 python -m unittest discover -s Lab-7 -p "test_*.py" -v
+```
+
+# AI Lab 8 – Mid-Term Student Campus Guide
+
+Lab 8 uses dictionary-based service keywords, basic text normalization, and BFS to route student requests across a small campus map. It includes a PEAS table, Labs 1-7 concept mapping, tests, and an unknown-query fallback. See [Lab-8/README.md](./Lab-8/README.md) for run instructions.
+
+```powershell
+python Lab-8/campus_guide.py "I need help with the library"
+python -m unittest discover -s Lab-8 -p "test_*.py" -v
 ```

@@ -1,0 +1,43 @@
+﻿Query: I need help with the library
+Normalized tokens: ['i', 'need', 'help', 'with', 'the', 'library']
+Matched service: Library
+Matched keywords: library
+BFS expansion: Helpdesk -> Student Center -> Library
+Route: Helpdesk -> Library
+Response: The Library can help with books, study spaces, and research resources.
+Limit: This practice guide is not an official directory or source of university policy.
+
+Query: Where is the registration office?
+Normalized tokens: ['where', 'is', 'the', 'registration', 'office']
+Matched service: Registration
+Matched keywords: registration
+BFS expansion: Helpdesk -> Student Center -> Library -> Registrar
+Route: Helpdesk -> Student Center -> Registrar
+Response: The Registrar handles registration and course-record questions.
+Limit: This practice guide is not an official directory or source of university policy.
+
+Query: My campus wifi login does not work
+Normalized tokens: ['my', 'campus', 'wifi', 'login', 'does', 'not', 'work']
+Matched service: Technology
+Matched keywords: login, wifi
+BFS expansion: Helpdesk -> Student Center -> Library -> Registrar -> Finance Office -> IT Office
+Route: Helpdesk -> Student Center -> IT Office
+Response: The IT Office can help with accounts, devices, and campus network access.
+Limit: This practice guide is not an official directory or source of university policy.
+
+Query: I have a question about financial aid
+Normalized tokens: ['i', 'have', 'a', 'question', 'about', 'financial', 'aid']
+Matched service: Finance
+Matched keywords: aid, financial
+BFS expansion: Helpdesk -> Student Center -> Library -> Registrar -> Finance Office
+Route: Helpdesk -> Student Center -> Finance Office
+Response: The Finance Office can direct questions about tuition, fees, and payments.
+Limit: This practice guide is not an official directory or source of university policy.
+
+Query: What is the best pizza in town?
+Normalized tokens: ['what', 'is', 'the', 'best', 'pizza', 'in', 'town']
+Matched service: none
+BFS expansion: not run
+Route: unavailable
+Response: I couldn't identify a campus service from that request. Please rephrase it or ask the Helpdesk for assistance.
+Limit: This practice guide is not an official directory or source of university policy.
