@@ -72,6 +72,13 @@ F25-AI-LAB/
 │   ├── Lab8_Report.docx
 │   └── lab8_output.txt
 │
+├── Lab-9/
+│   ├── lab9_data_loading.py
+│   ├── test_lab9.py
+│   ├── requirements.txt
+│   ├── wine_quality.csv
+│   └── Lab9_Report.docx
+│
 └── README.md
 ```
 
@@ -341,4 +348,14 @@ Lab 8 uses dictionary-based service keywords, basic text normalization, and BFS 
 ```powershell
 python Lab-8/campus_guide.py "I need help with the library"
 python -m unittest discover -s Lab-8 -p "test_*.py" -v
+```
+
+# AI Lab 9 – Machine Learning Data Loading
+
+Lab 9 uses the licensed UCI Wine Quality dataset (not the House Data demonstration) to practice CSV download/loading, pandas DataFrame inspection, and target/features selection. No model is trained. See [Lab-9/README.md](./Lab-9/README.md) for attribution and run instructions.
+
+```powershell
+python -m pip install -r Lab-9/requirements.txt
+python Lab-9/lab9_data_loading.py
+python -m unittest discover -s Lab-9 -p "test_*.py" -v
 ```
