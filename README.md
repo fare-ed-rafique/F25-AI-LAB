@@ -58,6 +58,13 @@ F25-AI-LAB/
 │   ├── requirements.txt
 │   └── Lab6_Report.docx
 │
+├── Lab-7/
+│   ├── lab7_helpdesk.py
+│   ├── test_lab7.py
+│   ├── create_report.py
+│   ├── Lab7_Report.docx
+│   └── lab7_output.txt
+│
 └── README.md
 ```
 
@@ -309,4 +316,13 @@ The complete evaluation writes `retrieval_log.csv` and `retrieval_summary.json`;
 
 ```bash
 python -m unittest discover -s Lab-6 -p "test*.py" -v
+```
+
+# AI Lab 7 – Integrated Campus Helpdesk Assistant
+
+Lab 7 combines text tokenization, transparent keyword rules, PEAS, and BFS pathfinding in a command-line helpdesk assistant. It prints a route and general guidance for recognized topics and a safe fallback for unknown queries. See [Lab-7/README.md](./Lab-7/README.md) for run instructions and the report.
+
+```powershell
+python Lab-7/lab7_helpdesk.py "Where can I get help with registration?"
+python -m unittest discover -s Lab-7 -p "test_*.py" -v
 ```

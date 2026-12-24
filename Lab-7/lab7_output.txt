@@ -1,0 +1,39 @@
+﻿Query: Where can I get help with registration?
+Clean tokens: ['where', 'can', 'i', 'get', 'help', 'with', 'registration']
+Matched service: Registrar
+BFS expansion: Helpdesk -> Student Services -> IT Support -> Library -> Registrar
+Route: Helpdesk -> Student Services -> Registrar
+Guidance: Ask the Registrar about registration and course records.
+Limit: This simple assistant provides routing guidance only, not authoritative university advice.
+
+Query: How can I reset my campus password?
+Clean tokens: ['how', 'can', 'i', 'reset', 'my', 'campus', 'password']
+Matched service: IT Support
+BFS expansion: Helpdesk -> Student Services -> IT Support
+Route: Helpdesk -> IT Support
+Guidance: Ask IT Support for account, network, or computer assistance.
+Limit: This simple assistant provides routing guidance only, not authoritative university advice.
+
+Query: Where can I find books to borrow?
+Clean tokens: ['where', 'can', 'i', 'find', 'books', 'to', 'borrow']
+Matched service: Library
+BFS expansion: Helpdesk -> Student Services -> IT Support -> Library
+Route: Helpdesk -> Library
+Guidance: Ask the Library about books, study spaces, or research resources.
+Limit: This simple assistant provides routing guidance only, not authoritative university advice.
+
+Query: Who can explain my tuition payment?
+Clean tokens: ['who', 'can', 'explain', 'my', 'tuition', 'payment']
+Matched service: Financial Aid
+BFS expansion: Helpdesk -> Student Services -> IT Support -> Library -> Registrar -> Financial Aid
+Route: Helpdesk -> Student Services -> Financial Aid
+Guidance: Ask Financial Aid about tuition, fees, scholarships, or payment options.
+Limit: This simple assistant provides routing guidance only, not authoritative university advice.
+
+Query: What is the best pizza in town?
+Clean tokens: ['what', 'is', 'the', 'best', 'pizza', 'in', 'town']
+Matched service: none
+BFS expansion: not run
+Route: unavailable
+Guidance: I couldn't match that query to a support topic. Please rephrase it or contact the campus helpdesk for direction.
+Limit: This simple assistant provides routing guidance only, not authoritative university advice.
