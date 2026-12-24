@@ -1,0 +1,48 @@
+Graph (travel-time units):
+  S: [('A', 1), ('B', 4)]
+  A: [('C', 2)]
+  B: [('G', 5)]
+  C: [('G', 3)]
+  G: []
+Heuristic: {'S': 5, 'A': 4, 'B': 4, 'C': 2, 'G': 0}
+
+Heuristic audit:
+  true remaining costs: {'S': 6, 'A': 5, 'B': 5, 'C': 3, 'G': 0}
+  consistency S -> A: 5 <= 5 : PASS
+  consistency S -> B: 5 <= 8 : PASS
+  consistency A -> C: 4 <= 4 : PASS
+  consistency B -> G: 4 <= 5 : PASS
+  consistency C -> G: 2 <= 3 : PASS
+
+A* with supplied heuristic:
+  S expanded: g=0, h=5, f=5 | frontier [A(g=1, h=4, f=5), B(g=4, h=4, f=8)]
+  A expanded: g=1, h=4, f=5 | frontier [C(g=3, h=2, f=5), B(g=4, h=4, f=8)]
+  C expanded: g=3, h=2, f=5 | frontier [G(g=6, h=0, f=6), B(g=4, h=4, f=8)]
+  G goal processed: g=6, h=0, f=6 | frontier []
+  processed: S -> A -> C -> G
+  expanded (successors examined): S -> A -> C
+  result: S -> A -> C -> G | cost 6 | independent sum 6
+  expansion count: 3
+
+UCS control (h=0):
+  S expanded: g=0, h=0, f=0 | frontier [A(g=1, h=0, f=1), B(g=4, h=0, f=4)]
+  A expanded: g=1, h=0, f=1 | frontier [C(g=3, h=0, f=3), B(g=4, h=0, f=4)]
+  C expanded: g=3, h=0, f=3 | frontier [B(g=4, h=0, f=4), G(g=6, h=0, f=6)]
+  B expanded: g=4, h=0, f=4 | frontier [G(g=6, h=0, f=6)]
+  G goal processed: g=6, h=0, f=6 | frontier []
+  processed: S -> A -> C -> B -> G
+  expanded (successors examined): S -> A -> C -> B
+  result: S -> A -> C -> G | cost 6 | independent sum 6
+  expansion count: 4
+
+A* with overestimate h(C)=10:
+  S expanded: g=0, h=5, f=5 | frontier [A(g=1, h=4, f=5), B(g=4, h=4, f=8)]
+  A expanded: g=1, h=4, f=5 | frontier [B(g=4, h=4, f=8), C(g=3, h=10, f=13)]
+  B expanded: g=4, h=4, f=8 | frontier [G(g=9, h=0, f=9), C(g=3, h=10, f=13)]
+  G goal processed: g=9, h=0, f=9 | frontier []
+  processed: S -> A -> B -> G
+  expanded (successors examined): S -> A -> B
+  result: S -> B -> G | cost 9 | independent sum 9
+  expansion count: 3
+
+Comparison: A* cost 6, UCS cost 6; expanded 3 vs 4. Overestimated run cost 9 and path S -> B -> G.

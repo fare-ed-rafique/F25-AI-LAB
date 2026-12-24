@@ -36,6 +36,12 @@ F25-AI-LAB/
 │   ├── create_report.py
 │   └── Lab3_Report.docx
 │
+├── Lab-4/
+│   ├── lab4_astar_audit.py
+│   ├── test_lab4.py
+│   ├── create_report.py
+│   └── Lab4_Report.docx
+│
 └── README.md
 ```
 
@@ -202,3 +208,38 @@ python create_report.py
 ```
 
 The weighted extension adds `C -> G` and documents all weights in the Lab-3 README/report. These weights produce BFS route cost 12 and UCS route cost 3, as specified in the manual.
+
+# AI Lab 4 – Informed Search: Heuristics & A*
+
+## Overview
+
+This lab implements A* search, audits heuristic admissibility and consistency, compares A* with a zero-heuristic UCS run, and demonstrates the effect of an overestimating heuristic.
+
+## Project Structure
+
+```text
+Lab-4/
+├── lab4_astar_audit.py
+├── test_lab4.py
+├── create_report.py
+├── Lab4_Report.docx
+└── lab4_astar_output.txt
+```
+
+## How to Run
+
+From the repository root:
+
+```bash
+python Lab-4/lab4_astar_audit.py
+python -m unittest discover -s Lab-4 -p "test_*.py" -v
+```
+
+To regenerate the Word report, install `python-docx` and run:
+
+```bash
+cd Lab-4
+python create_report.py
+```
+
+The report includes the manual frontier calculations, heuristic audit, measured A*/UCS expansions, independent path-cost sums, edge-case tests, and the `h(C)=10` overestimate experiment.
