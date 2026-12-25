@@ -1,0 +1,35 @@
+Lab 13 verification
+
+Dataset:
+- 891 rows, 12 columns
+- Target Survived counts: 549 did not survive, 342 survived
+- Missing Age: 177
+- Missing Embarked: 2
+
+Split:
+- Training rows: 712
+- Test rows: 179
+- test_size=0.2
+- random_state=42
+- stratify=Survived
+
+Test accuracy:
+- Decision Tree: 0.8156
+- Random Forest: 0.8156
+- SVM: 0.8156
+- Logistic Regression: 0.8045
+
+Valid example 1:
+Pclass=1, Sex=female, Age=29, SibSp=0, Parch=0, Fare=100, Embarked=C
+Predicted: Survived
+
+Valid example 2:
+Pclass=3, Sex=male, Age=22, SibSp=1, Parch=0, Fare=7.25, Embarked=S
+Predicted: Did not survive
+
+Invalid example:
+Age=not-a-number
+Expected result: "Age must be a valid number."
+
+Automated test command:
+python -m unittest discover -s Lab-13 -p "test_*.py" -v

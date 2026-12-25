@@ -1,0 +1,139 @@
+{
+  "dataset": "Lab-13/train.csv",
+  "dataset_source_url": "https://www.kaggle.com/c/titanic/data",
+  "download_mirror": "https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv",
+  "target": "Survived",
+  "features": [
+    "Pclass",
+    "Age",
+    "SibSp",
+    "Parch",
+    "Fare",
+    "Sex",
+    "Embarked"
+  ],
+  "excluded": [
+    "PassengerId",
+    "Name",
+    "Ticket",
+    "Cabin",
+    "Survived"
+  ],
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": "Survived",
+    "training_rows": 712,
+    "test_rows": 179
+  },
+  "preprocessing": {
+    "numeric": [
+      "Pclass",
+      "Age",
+      "SibSp",
+      "Parch",
+      "Fare"
+    ],
+    "numeric_steps": [
+      "median imputation",
+      "standard scaling"
+    ],
+    "categorical": [
+      "Sex",
+      "Embarked"
+    ],
+    "categorical_steps": [
+      "most-frequent imputation",
+      "one-hot encoding"
+    ],
+    "fitted": "inside pipelines using training folds only"
+  },
+  "model_settings": {
+    "Logistic Regression": {
+      "max_iter": 1000,
+      "random_state": 42
+    },
+    "Decision Tree": {
+      "random_state": 42
+    },
+    "Random Forest": {
+      "n_estimators": 200,
+      "random_state": 42,
+      "n_jobs": -1
+    },
+    "SVM": {
+      "kernel": "rbf",
+      "C": 1.0,
+      "gamma": "scale",
+      "random_state": 42
+    }
+  },
+  "results": [
+    {
+      "model": "Decision Tree",
+      "test_accuracy": 0.8156424581005587
+    },
+    {
+      "model": "Random Forest",
+      "test_accuracy": 0.8156424581005587
+    },
+    {
+      "model": "SVM",
+      "test_accuracy": 0.8156424581005587
+    },
+    {
+      "model": "Logistic Regression",
+      "test_accuracy": 0.8044692737430168
+    }
+  ],
+  "confusion_matrices_labels_0_1": {
+    "Logistic Regression": [
+      [
+        98,
+        12
+      ],
+      [
+        23,
+        46
+      ]
+    ],
+    "Decision Tree": [
+      [
+        97,
+        13
+      ],
+      [
+        20,
+        49
+      ]
+    ],
+    "Random Forest": [
+      [
+        98,
+        12
+      ],
+      [
+        21,
+        48
+      ]
+    ],
+    "SVM": [
+      [
+        100,
+        10
+      ],
+      [
+        23,
+        46
+      ]
+    ]
+  },
+  "best_model": "Decision Tree",
+  "models_tied_at_best_accuracy": [
+    "Decision Tree",
+    "Random Forest",
+    "SVM"
+  ],
+  "saved_pipeline": "titanic_best_pipeline.joblib",
+  "reload_predictions_agree": true
+}

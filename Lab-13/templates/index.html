@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Titanic Survival Predictor</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="card">
+    <h1>Titanic Survival Predictor</h1>
+    <p class="intro">Enter passenger details. This is a historical-dataset estimate, not a certainty about a real person.</p>
+
+    {% if errors %}
+      <div class="message error" role="alert">
+        <strong>Please correct the following:</strong>
+        <ul>
+          {% for field, message in errors.items() %}
+            <li>{{ message }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    {% endif %}
+
+    {% if prediction is not none %}
+      <div class="message success" role="status">
+        <span>Predicted result</span>
+        {% if prediction == 1 %}
+          <strong>Survived</strong>
+        {% else %}
+          <strong>Did not survive</strong>
+        {% endif %}
+        {% if probability is not none %}
+          <small>Model confidence: {{ "%.1f"|format(probability * 100) }}%</small>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    <form method="post" novalidate>
+      <div class="grid">
+        {% for column in numeric_features %}
+          <label for="{{ column }}">
+            <span>{{ feature_labels[column] }}</span>
+            <input
+              id="{{ column }}"
+              name="{{ column }}"
+              type="number"
+              step="any"
+              required
+              min="{{ feature_stats[column].min }}"
+              max="{{ feature_stats[column].max }}"
+              value="{{ form_values[column] }}"
+            >
+            <small>{{ feature_stats[column].min }} to {{ feature_stats[column].max }}</small>
+          </label>
+        {% endfor %}
+      </div>
+
+      <fieldset>
+        <legend>Sex</legend>
+        <label class="radio"><input type="radio" name="Sex" value="male" {% if form_values.Sex == "male" %}checked{% endif %}> Male</label>
+        <label class="radio"><input type="radio" name="Sex" value="female" {% if form_values.Sex == "female" %}checked{% endif %}> Female</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Port of embarkation</legend>
+        <select name="Embarked" required>
+          <option value="">Choose a port</option>
+          <option value="C" {% if form_values.Embarked == "C" %}selected{% endif %}>C - Cherbourg</option>
+          <option value="Q" {% if form_values.Embarked == "Q" %}selected{% endif %}>Q - Queenstown</option>
+          <option value="S" {% if form_values.Embarked == "S" %}selected{% endif %}>S - Southampton</option>
+        </select>
+      </fieldset>
+
+      <button type="submit">Predict</button>
+    </form>
+  </main>
+</body>
+</html>

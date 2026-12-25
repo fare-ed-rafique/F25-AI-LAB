@@ -1,0 +1,25 @@
+Create a reproducible Python machine-learning revision project using the Titanic
+train.csv dataset and the target column Survived.
+
+Dataset and objective:
+- Load train.csv with pandas.
+- Target: Survived (0 = did not survive, 1 = survived).
+- Features: Pclass, Sex, Age, SibSp, Parch, Fare, Embarked.
+- Exclude PassengerId, Name, Ticket, Cabin, and Survived from features.
+
+Requirements:
+1. Print head, tail, shape, columns, data types and missing-value counts.
+2. Report the target distribution and relationships for Sex and Pclass.
+3. Perform median imputation and standard scaling for numeric features.
+4. Perform most-frequent imputation and one-hot encoding for categorical features.
+5. Put preprocessing inside sklearn pipelines to prevent leakage.
+6. Split with test_size=0.2, random_state=42 and stratify=y.
+7. Train and compare Logistic Regression, Decision Tree, Random Forest and SVM
+   using test accuracy from the same split.
+8. Save the highest-accuracy complete pipeline with joblib.
+9. Create a Flask single-page app that loads the pipeline, accepts all seven
+   passenger fields, validates missing/non-numeric/out-of-range inputs, and
+   displays a survival prediction.
+10. Include tests for the data, four-model comparison, two valid inputs, and
+    one invalid input.
+11. Do not present predictions as certain outcomes for real people.

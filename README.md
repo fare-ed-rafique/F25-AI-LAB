@@ -408,3 +408,18 @@ python -m pip install -r Lab-12/requirements.txt
 python Lab-12/app.py
 python -m unittest discover -s Lab-12 -p "test_*.py" -v
 ```
+
+# AI Lab 13 – Titanic Machine Learning Revision
+
+Lab 13 revises the end-to-end machine-learning workflow on the Titanic
+dataset. It performs EDA and leakage-safe preprocessing, compares Logistic
+Regression, Decision Tree, Random Forest, and SVM on the same stratified split,
+saves the highest-accuracy pipeline, and provides a Flask application.
+See [Lab-13/README.md](./Lab-13/README.md) for the actual results and evidence.
+
+```powershell
+python -m pip install -r Lab-13/requirements.txt
+python Lab-13/lab13_titanic_ml.py
+python -m unittest discover -s Lab-13 -p "test_*.py" -v
+python Lab-13/app.py
+```
