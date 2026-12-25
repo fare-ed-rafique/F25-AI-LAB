@@ -1,0 +1,25 @@
+Dataset: Lab-10/wine_quality_processed.csv
+Task: regression (numeric target)
+Target: quality
+Features: fixed_acidity, volatile_acidity, citric_acid, residual_sugar, chlorides, free_sulfur_dioxide, total_sulfur_dioxide, density, pH, sulphates, alcohol, color_red, color_white
+Model: RandomForestRegressor (200 trees)
+Split: 80% train / 20% test; random_state=42
+Training rows: 4256
+Held-out test rows: 1064
+
+Held-out test metrics (not training accuracy):
+MAE: 0.5084 quality points
+MSE: 0.4401 squared quality points
+RMSE: 0.6634 quality points
+R-squared: 0.4147
+
+Interpretation:
+MAE is the average absolute prediction error in quality-score points.
+RMSE is in quality-score points and gives larger errors more influence.
+R-squared compares model predictions with predicting the test-set mean; it can be negative when predictions are worse than that baseline.
+This is one reproducible holdout result, not a guarantee of performance on future samples. Wine quality scores are concentrated around 5 and 6, so rare scores and a single random split limit how broadly these metrics generalize. Cross-validation and additional suitable data could improve the reliability assessment.
+
+Model saved: wine_quality_random_forest.joblib
+Reload check: passed; maximum prediction difference 0
+Test predictions saved: test_predictions.csv
+The test set was not used for fitting or parameter tuning.

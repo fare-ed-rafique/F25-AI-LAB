@@ -381,3 +381,17 @@ python -m pip install -r Lab-10/requirements.txt
 python Lab-10/lab10_eda_preprocessing.py
 python -m unittest discover -s Lab-10 -p "test_*.py" -v
 ```
+
+# AI Lab 11 – Model Training and Evaluation
+
+Lab 11 trains a reproducible Random Forest regression model on the processed
+wine-quality data from Lab 10. It holds out 20% for testing, reports MAE, MSE,
+RMSE, and R-squared, saves the model and test predictions, and verifies that
+reloading the model reproduces the predictions. See [Lab-11/README.md](./Lab-11/README.md)
+for metrics, run instructions, and viva notes.
+
+```powershell
+python -m pip install -r Lab-11/requirements.txt
+python Lab-11/lab11_model_evaluation.py
+python -m unittest discover -s Lab-11 -p "test_*.py" -v
+```
