@@ -1,0 +1,25 @@
+Create a small Python Flask single-page web application using the existing UCI
+Wine Quality dataset and the saved Lab 11 RandomForestRegressor model.
+
+Use these exact inputs:
+- Dataset: Lab-10/wine_quality_processed.csv
+- Target: quality
+- Model file: Lab-12/model.pkl, saved with joblib
+- Feature order: fixed_acidity, volatile_acidity, citric_acid,
+  residual_sugar, chlorides, free_sulfur_dioxide,
+  total_sulfur_dioxide, density, pH, sulphates, alcohol,
+  color_red, color_white
+- Task type: regression
+
+Requirements:
+1. Load model.pkl once at startup and call model.predict() for form submissions.
+2. Create one page with a form containing every required feature.
+3. Replace color_red and color_white inputs with one red/white radio choice
+   that produces the matching 1/0 one-hot values.
+4. Convert submitted values to floats and reject missing, non-numeric,
+   non-finite, and out-of-dataset-range values with clear HTML messages.
+5. Display a clearly labeled numeric predicted quality estimate.
+6. Include Flask tests for the page, two valid submissions, one invalid
+   submission, and the model's feature order.
+7. Do not expose secrets or retrain a model for each request.
+8. Run locally with: python app.py

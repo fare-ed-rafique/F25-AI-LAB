@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wine Quality Predictor</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="card">
+    <h1>Wine Quality Predictor</h1>
+    <p class="intro">Enter the required wine measurements. The result is a model estimate, not a guarantee.</p>
+
+    {% if errors %}
+      <div class="message error" role="alert">
+        <strong>Please correct the following:</strong>
+        <ul>
+          {% for field, message in errors.items() %}
+            <li>{{ message }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    {% endif %}
+
+    {% if prediction is not none %}
+      <div class="message success" role="status">
+        <span>Estimated wine quality</span>
+        <strong>{{ "%.2f"|format(prediction) }}</strong>
+      </div>
+    {% endif %}
+
+    <form method="post" novalidate>
+      <div class="grid">
+        {% for column in feature_columns %}
+          <label for="{{ column }}">
+            <span>{{ feature_labels[column] }}</span>
+            <input
+              id="{{ column }}"
+              name="{{ column }}"
+              type="number"
+              step="any"
+              required
+              min="{{ feature_stats[column].min }}"
+              max="{{ feature_stats[column].max }}"
+              value="{{ form_values[column] }}"
+            >
+            <small>{{ feature_stats[column].min }} to {{ feature_stats[column].max }}</small>
+          </label>
+        {% endfor %}
+      </div>
+
+      <fieldset>
+        <legend>Wine color</legend>
+        <label class="radio">
+          <input type="radio" name="wine_color" value="red" {% if form_values.wine_color == "red" %}checked{% endif %}>
+          Red wine
+        </label>
+        <label class="radio">
+          <input type="radio" name="wine_color" value="white" {% if form_values.wine_color == "white" %}checked{% endif %}>
+          White wine
+        </label>
+      </fieldset>
+
+      <button type="submit">Predict</button>
+    </form>
+  </main>
+</body>
+</html>

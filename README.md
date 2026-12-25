@@ -395,3 +395,16 @@ python -m pip install -r Lab-11/requirements.txt
 python Lab-11/lab11_model_evaluation.py
 python -m unittest discover -s Lab-11 -p "test_*.py" -v
 ```
+
+# AI Lab 12 – Flask Web Application
+
+Lab 12 deploys the Lab 11 Random Forest regression model in a Flask
+single-page app. The page collects all 13 features, maps the chosen wine color
+to the model's one-hot columns, validates input, and displays a prediction
+estimate. See [Lab-12/README.md](./Lab-12/README.md) for setup and evidence.
+
+```powershell
+python -m pip install -r Lab-12/requirements.txt
+python Lab-12/app.py
+python -m unittest discover -s Lab-12 -p "test_*.py" -v
+```

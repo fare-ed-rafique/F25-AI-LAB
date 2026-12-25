@@ -1,0 +1,16 @@
+Lab 12 application verification
+
+Valid example 1 (red wine):
+Input: 7.4, 0.70, 0.0, 1.9, 0.076, 11, 34, 0.9978, 3.51, 0.56, 9.4, red
+Prediction: 5.06
+
+Valid example 2 (white wine):
+Input: 6.9, 0.28, 0.34, 1.8, 0.044, 26, 130, 0.9937, 3.21, 0.48, 11.0, white
+Prediction: 5.96
+
+Invalid example:
+fixed_acidity=not-a-number
+Expected result: "Fixed acidity must be a valid number."
+
+Automated test command:
+python -m unittest discover -s Lab-12 -p "test_*.py" -v
