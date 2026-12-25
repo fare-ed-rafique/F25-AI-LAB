@@ -250,7 +250,11 @@ def train_compare_save(frame: pd.DataFrame, output_dir: Path = ROOT):
         ]
     )
     (output_dir / "eda_preprocessing_report.txt").write_text(
-        "\n".join(line.rstrip() for line in report) + "\n", encoding="utf-8"
+        "\n".join(
+            line.rstrip()
+            for line in "\n".join(report).splitlines()
+        ) + "\n",
+        encoding="utf-8",
     )
 
     predictions = pd.DataFrame(

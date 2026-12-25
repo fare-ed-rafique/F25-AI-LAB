@@ -58,13 +58,13 @@ Survived
 
 Relationship: sex vs survival:
 Survived         0         1
-Sex                         
+Sex
 female    0.257962  0.742038
 male      0.811092  0.188908
 
 Relationship: passenger class vs survival:
 Survived         0         1
-Pclass                      
+Pclass
 1         0.370370  0.629630
 2         0.527174  0.472826
 3         0.757637  0.242363
