@@ -1,0 +1,10 @@
+Dataset source: Lab-9/wine_quality.csv (UCI Wine Quality)
+Target: quality
+Rows before: 6497
+Rows after: 5320
+Decisions:
+- Removed 1177 exact duplicate rows (6497 -> 5320 rows); identical full records do not add distinct observations.
+- Converted target 'quality' to int64 after verifying its non-missing values are whole numbers.
+- One-hot encoded categorical feature(s) ['color'] as integer indicator columns; the original categorical columns were replaced.
+- Retained target column 'quality'; no prediction model was trained.
+- Final rows: 5320; final columns: 14.

@@ -1,0 +1,74 @@
+Dataset: UCI Wine Quality (same CSV as Lab 9)
+Prediction target: quality
+Shape (rows, columns): (6497, 13)
+Columns: ['fixed_acidity', 'volatile_acidity', 'citric_acid', 'residual_sugar', 'chlorides', 'free_sulfur_dioxide', 'total_sulfur_dioxide', 'density', 'pH', 'sulphates', 'alcohol', 'quality', 'color']
+Feature columns: ['fixed_acidity', 'volatile_acidity', 'citric_acid', 'residual_sugar', 'chlorides', 'free_sulfur_dioxide', 'total_sulfur_dioxide', 'density', 'pH', 'sulphates', 'alcohol', 'color']
+
+DataFrame info:
+<class 'pandas.DataFrame'>
+RangeIndex: 6497 entries, 0 to 6496
+Data columns (total 13 columns):
+ #   Column                Non-Null Count  Dtype
+---  ------                --------------  -----
+ 0   fixed_acidity         6497 non-null   float64
+ 1   volatile_acidity      6497 non-null   float64
+ 2   citric_acid           6497 non-null   float64
+ 3   residual_sugar        6497 non-null   float64
+ 4   chlorides             6497 non-null   float64
+ 5   free_sulfur_dioxide   6497 non-null   float64
+ 6   total_sulfur_dioxide  6497 non-null   float64
+ 7   density               6497 non-null   float64
+ 8   pH                    6497 non-null   float64
+ 9   sulphates             6497 non-null   float64
+ 10  alcohol               6497 non-null   float64
+ 11  quality               6497 non-null   int64
+ 12  color                 6497 non-null   str
+dtypes: float64(11), int64(1), str(1)
+memory usage: 660.0 KB
+
+Descriptive statistics (describe(include='all')):
+        fixed_acidity  volatile_acidity  citric_acid  residual_sugar    chlorides  free_sulfur_dioxide  total_sulfur_dioxide      density           pH    sulphates      alcohol      quality  color
+count     6497.000000       6497.000000  6497.000000     6497.000000  6497.000000          6497.000000           6497.000000  6497.000000  6497.000000  6497.000000  6497.000000  6497.000000   6497
+unique            NaN               NaN          NaN             NaN          NaN                  NaN                   NaN          NaN          NaN          NaN          NaN          NaN      2
+top               NaN               NaN          NaN             NaN          NaN                  NaN                   NaN          NaN          NaN          NaN          NaN          NaN  white
+freq              NaN               NaN          NaN             NaN          NaN                  NaN                   NaN          NaN          NaN          NaN          NaN          NaN   4898
+mean         7.215307          0.339666     0.318633        5.443235     0.056034            30.525319            115.744574     0.994697     3.218501     0.531268    10.491801     5.818378    NaN
+std          1.296434          0.164636     0.145318        4.757804     0.035034            17.749400             56.521855     0.002999     0.160787     0.148806     1.192712     0.873255    NaN
+min          3.800000          0.080000     0.000000        0.600000     0.009000             1.000000              6.000000     0.987110     2.720000     0.220000     8.000000     3.000000    NaN
+25%          6.400000          0.230000     0.250000        1.800000     0.038000            17.000000             77.000000     0.992340     3.110000     0.430000     9.500000     5.000000    NaN
+50%          7.000000          0.290000     0.310000        3.000000     0.047000            29.000000            118.000000     0.994890     3.210000     0.510000    10.300000     6.000000    NaN
+75%          7.700000          0.400000     0.390000        8.100000     0.065000            41.000000            156.000000     0.996990     3.320000     0.600000    11.300000     6.000000    NaN
+max         15.900000          1.580000     1.660000       65.800000     0.611000           289.000000            440.000000     1.038980     4.010000     2.000000    14.900000     9.000000    NaN
+
+Missing values by column:
+fixed_acidity           0
+volatile_acidity        0
+citric_acid             0
+residual_sugar          0
+chlorides               0
+free_sulfur_dioxide     0
+total_sulfur_dioxide    0
+density                 0
+pH                      0
+sulphates               0
+alcohol                 0
+quality                 0
+color                   0
+Total missing values: 0
+Exact duplicate rows: 1177
+
+Categorical value counts:
+color:
+color
+white    4898
+red      1599
+
+Target value counts:
+quality
+3      30
+4     216
+5    2138
+6    2836
+7    1079
+8     193
+9       5

@@ -79,6 +79,13 @@ F25-AI-LAB/
 │   ├── wine_quality.csv
 │   └── Lab9_Report.docx
 │
+├── Lab-10/
+│   ├── lab10_eda_preprocessing.py
+│   ├── test_lab10.py
+│   ├── wine_quality_processed.csv
+│   ├── quality_distribution.png
+│   └── README.md
+│
 └── README.md
 ```
 
@@ -358,4 +365,19 @@ Lab 9 uses the licensed UCI Wine Quality dataset (not the House Data demonstrati
 python -m pip install -r Lab-9/requirements.txt
 python Lab-9/lab9_data_loading.py
 python -m unittest discover -s Lab-9 -p "test_*.py" -v
+```
+
+# AI Lab 10 – Machine Learning EDA and Pre-Processing
+
+Lab 10 continues Lab 9 with the same UCI Wine Quality CSV and `quality` target.
+It reports dataset structure and quality, plots the target distribution, removes
+exact duplicates, applies documented missing-value strategies, and one-hot
+encodes the categorical `color` feature. The raw Lab 9 CSV remains unchanged;
+the processed CSV and EDA evidence are saved under `Lab-10/`. No model is
+trained. See [Lab-10/README.md](./Lab-10/README.md) for findings and attribution.
+
+```powershell
+python -m pip install -r Lab-10/requirements.txt
+python Lab-10/lab10_eda_preprocessing.py
+python -m unittest discover -s Lab-10 -p "test_*.py" -v
 ```
